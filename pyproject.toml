@@ -7,7 +7,9 @@ authors = [
     { name = "Himanshu_Sharma", email = "himanshu.s6487@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "imagehash>=5.0.3",
+]
 
 [project.scripts]
 classification-waste-in-image-model = "classification_waste_in_image_model:main"
