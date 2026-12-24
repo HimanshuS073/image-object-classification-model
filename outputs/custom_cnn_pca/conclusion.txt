@@ -1,0 +1,1 @@
+PCA99 retained 99.01% of training variance using 206 of 1536 features (86.59% reduction). Compared with the matched full-feature head, mean test accuracy changed by +1.41 percentage points and macro F1 by +1.05 points on a 0–100 scale. Original CNN accuracy was 81.00% and macro F1 was 0.7913.
