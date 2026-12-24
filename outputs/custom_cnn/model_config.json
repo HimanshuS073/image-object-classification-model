@@ -1,0 +1,45 @@
+{
+  "architecture": "WasteCNN: 3 double-convolution blocks (32/64/128); adaptive average pooling (3,4); 128-unit head; dropout 0.30",
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "image_size_wh": [
+    128,
+    96
+  ],
+  "rgb_mean": [
+    0.6729586720466614,
+    0.638764500617981,
+    0.6032436490058899
+  ],
+  "rgb_std": [
+    0.2047821432352066,
+    0.2062252014875412,
+    0.22864939272403717
+  ],
+  "seed": 42,
+  "parameter_count": 484966,
+  "batch_size": 32,
+  "max_epochs": 30,
+  "epochs_run": 30,
+  "selected_epoch": 30,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "balanced_class_weights": true,
+  "class_weights": {
+    "cardboard": 1.0406360626220703,
+    "glass": 0.8462643623352051,
+    "metal": 1.026132345199585,
+    "paper": 0.7062349915504456,
+    "plastic": 0.8764880895614624,
+    "trash": 3.0677082538604736
+  },
+  "augmentation": true,
+  "device": "cuda",
+  "training_seconds": 178.21947862400066
+}

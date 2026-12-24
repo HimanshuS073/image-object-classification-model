@@ -1,0 +1,179 @@
+{
+  "model": "Custom CNN (PyTorch from scratch)",
+  "feature_type": "Learned RGB convolutional features",
+  "split_sizes": {
+    "train": 1767,
+    "val": 375,
+    "test": 379
+  },
+  "architecture": "WasteCNN: 3 double-convolution blocks (32/64/128); adaptive average pooling (3,4); 128-unit head; dropout 0.30",
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "image_size_wh": [
+    128,
+    96
+  ],
+  "rgb_mean": [
+    0.6729586720466614,
+    0.638764500617981,
+    0.6032436490058899
+  ],
+  "rgb_std": [
+    0.2047821432352066,
+    0.2062252014875412,
+    0.22864939272403717
+  ],
+  "seed": 42,
+  "parameter_count": 484966,
+  "batch_size": 32,
+  "max_epochs": 30,
+  "epochs_run": 30,
+  "selected_epoch": 30,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "balanced_class_weights": true,
+  "class_weights": {
+    "cardboard": 1.0406360626220703,
+    "glass": 0.8462643623352051,
+    "metal": 1.026132345199585,
+    "paper": 0.7062349915504456,
+    "plastic": 0.8764880895614624,
+    "trash": 3.0677082538604736
+  },
+  "augmentation": true,
+  "device": "cuda",
+  "training_seconds": 178.21947862400066,
+  "train": {
+    "accuracy": 0.8732314657611772,
+    "balanced_accuracy": 0.8800460922757242,
+    "macro_precision": 0.8581133216739024,
+    "macro_recall": 0.8800460922757242,
+    "macro_f1": 0.8667849367985898,
+    "weighted_f1": 0.8734695143430785
+  },
+  "validation": {
+    "accuracy": 0.7733333333333333,
+    "balanced_accuracy": 0.7602684232078056,
+    "macro_precision": 0.7539622249697491,
+    "macro_recall": 0.7602684232078056,
+    "macro_f1": 0.7544996551109368,
+    "weighted_f1": 0.7764986318472586
+  },
+  "test": {
+    "accuracy": 0.8100263852242744,
+    "balanced_accuracy": 0.804169802571442,
+    "macro_precision": 0.7869363458382955,
+    "macro_recall": 0.804169802571442,
+    "macro_f1": 0.7913018535228563,
+    "weighted_f1": 0.8107941029128267
+  },
+  "test_prediction_seconds": 0.10149299200111273,
+  "test_prediction_ms_per_image": 0.26779153562298874,
+  "test_classification_report": {
+    "cardboard": {
+      "precision": 0.8852459016393442,
+      "recall": 0.9,
+      "f1-score": 0.8925619834710744,
+      "support": 60.0
+    },
+    "glass": {
+      "precision": 0.7294117647058823,
+      "recall": 0.8266666666666667,
+      "f1-score": 0.775,
+      "support": 75.0
+    },
+    "metal": {
+      "precision": 0.803921568627451,
+      "recall": 0.6721311475409836,
+      "f1-score": 0.7321428571428571,
+      "support": 61.0
+    },
+    "paper": {
+      "precision": 0.9310344827586207,
+      "recall": 0.8901098901098901,
+      "f1-score": 0.9101123595505618,
+      "support": 91.0
+    },
+    "plastic": {
+      "precision": 0.7794117647058824,
+      "recall": 0.7361111111111112,
+      "f1-score": 0.7571428571428571,
+      "support": 72.0
+    },
+    "trash": {
+      "precision": 0.5925925925925926,
+      "recall": 0.8,
+      "f1-score": 0.6808510638297872,
+      "support": 20.0
+    },
+    "accuracy": 0.8100263852242744,
+    "macro avg": {
+      "precision": 0.7869363458382955,
+      "recall": 0.804169802571442,
+      "f1-score": 0.7913018535228563,
+      "support": 379.0
+    },
+    "weighted avg": {
+      "precision": 0.8167638231643434,
+      "recall": 0.8100263852242744,
+      "f1-score": 0.8107941029128267,
+      "support": 379.0
+    }
+  },
+  "test_confusion_matrix": [
+    [
+      54,
+      2,
+      0,
+      1,
+      1,
+      2
+    ],
+    [
+      1,
+      62,
+      3,
+      1,
+      8,
+      0
+    ],
+    [
+      1,
+      12,
+      41,
+      2,
+      1,
+      4
+    ],
+    [
+      0,
+      1,
+      3,
+      81,
+      4,
+      2
+    ],
+    [
+      4,
+      7,
+      4,
+      1,
+      53,
+      3
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      16
+    ]
+  ]
+}

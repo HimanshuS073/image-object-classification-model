@@ -1,0 +1,160 @@
+{
+  "model": "NumPy multiclass logistic regression",
+  "feature_type": "HOG",
+  "feature_count": 5940,
+  "split_sizes": {
+    "train": 1767,
+    "val": 375,
+    "test": 379
+  },
+  "balanced_class_weights": true,
+  "class_weights": {
+    "cardboard": 1.0406360626220703,
+    "glass": 0.8462643623352051,
+    "metal": 1.026132345199585,
+    "paper": 0.7062349915504456,
+    "plastic": 0.8764880895614624,
+    "trash": 3.0677082538604736
+  },
+  "l2": 0.001,
+  "initial_lr": 0.05,
+  "max_epochs": 180,
+  "selected_epoch": 122,
+  "epochs_run": 152,
+  "training_seconds": 5.212905487999706,
+  "test_prediction_seconds": 0.0021232819999568164,
+  "test_prediction_ms_per_image": 0.005602327176667062,
+  "train": {
+    "accuracy": 0.7260894170911149,
+    "balanced_accuracy": 0.7507043984167522,
+    "macro_precision": 0.7147107208890477,
+    "macro_recall": 0.7507043984167522,
+    "macro_f1": 0.7255184094157228,
+    "weighted_f1": 0.7235863023125546
+  },
+  "validation": {
+    "accuracy": 0.536,
+    "balanced_accuracy": 0.5529863670380254,
+    "macro_precision": 0.5164464177571312,
+    "macro_recall": 0.5529863670380254,
+    "macro_f1": 0.5266407689486865,
+    "weighted_f1": 0.5309229317730957
+  },
+  "test": {
+    "accuracy": 0.58311345646438,
+    "balanced_accuracy": 0.5908248096772687,
+    "macro_precision": 0.5564687765991939,
+    "macro_recall": 0.5908248096772687,
+    "macro_f1": 0.5656109173295483,
+    "weighted_f1": 0.5820260490174891
+  },
+  "test_classification_report": {
+    "cardboard": {
+      "precision": 0.647887323943662,
+      "recall": 0.7666666666666667,
+      "f1-score": 0.7022900763358778,
+      "support": 60.0
+    },
+    "glass": {
+      "precision": 0.47619047619047616,
+      "recall": 0.4,
+      "f1-score": 0.43478260869565216,
+      "support": 75.0
+    },
+    "metal": {
+      "precision": 0.5344827586206896,
+      "recall": 0.5081967213114754,
+      "f1-score": 0.5210084033613446,
+      "support": 61.0
+    },
+    "paper": {
+      "precision": 0.75,
+      "recall": 0.6923076923076923,
+      "f1-score": 0.72,
+      "support": 91.0
+    },
+    "plastic": {
+      "precision": 0.5588235294117647,
+      "recall": 0.5277777777777778,
+      "f1-score": 0.5428571428571428,
+      "support": 72.0
+    },
+    "trash": {
+      "precision": 0.37142857142857144,
+      "recall": 0.65,
+      "f1-score": 0.4727272727272727,
+      "support": 20.0
+    },
+    "accuracy": 0.58311345646438,
+    "macro avg": {
+      "precision": 0.5564687765991939,
+      "recall": 0.5908248096772687,
+      "f1-score": 0.5656109173295483,
+      "support": 379.0
+    },
+    "weighted avg": {
+      "precision": 0.5886671213007545,
+      "recall": 0.58311345646438,
+      "f1-score": 0.5820260490174891,
+      "support": 379.0
+    }
+  },
+  "test_confusion_matrix": [
+    [
+      46,
+      6,
+      1,
+      4,
+      1,
+      2
+    ],
+    [
+      4,
+      30,
+      16,
+      3,
+      13,
+      9
+    ],
+    [
+      2,
+      11,
+      31,
+      5,
+      10,
+      2
+    ],
+    [
+      12,
+      3,
+      2,
+      63,
+      5,
+      6
+    ],
+    [
+      6,
+      10,
+      8,
+      7,
+      38,
+      3
+    ],
+    [
+      1,
+      3,
+      0,
+      2,
+      1,
+      13
+    ]
+  ],
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ]
+}
